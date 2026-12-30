@@ -1,6 +1,6 @@
 FROM wealdtech/ethdo:1.39.1 as ethdo
 
-FROM attestant/vouch:1.13.1
+FROM attestant/vouch:1.13.2
 
 COPY --from=ethdo /app/ethdo /app/ethdo
 
